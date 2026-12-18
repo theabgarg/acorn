@@ -648,6 +648,8 @@ pp.readTmplToken = function() {
       switch (ch) {
       case 13:
         if (this.input.charCodeAt(this.pos) === 10) ++this.pos
+        out += "\n"
+        break
       case 10:
         out += "\n"
         break
