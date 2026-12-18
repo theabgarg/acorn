@@ -141,6 +141,12 @@ pp.skipSpace = function() {
       if (this.input.charCodeAt(this.pos + 1) === 10) {
         ++this.pos
       }
+      ++this.pos
+      if (this.options.locations) {
+        ++this.curLine
+        this.lineStart = this.pos
+      }
+      break
     case 10: case 8232: case 8233:
       ++this.pos
       if (this.options.locations) {
